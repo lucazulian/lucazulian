@@ -1,37 +1,52 @@
 ### 👋 Ciao!
 
-I'm Luca Zulian, a Senior Software Developer with over 10 years of experience building scalable, reliable web applications. I specialise in Elixir, Phoenix, PostgreSQL, and TypeScript, working across the full stack to deliver clean, maintainable solutions.
-I'm passionate about functional programming, distributed systems, machine learning and exploring the foundations of computation through compilers, type theory, and formal methods.
+I'm Luca Zulian, a Senior Backend Engineer with over 20 years of experience building scalable, reliable, and high-availability distributed systems. I specialise in Elixir, Phoenix, PostgreSQL, and TypeScript, working across the backend stack to deliver clean, maintainable solutions. Lately I've also been integrating AI and large language models (LLMs) into production applications, building intelligent features and agentic systems.
+
+I'm passionate about functional programming, distributed systems, and exploring the foundations of computation through compilers, type theory, and formal methods.
 
 
 ### 💼 Technical Focus
 
 **Current Stack:** Elixir, Phoenix, PostgreSQL, TypeScript
 
-**Also Experienced With:** C, C#, Python, Haskell
+**AI & LLM:** Anthropic Claude, LangChain, OpenClaw, OpenCode, RAG (Retrieval-Augmented Generation), Prompt Engineering, Agentic AI Systems
 
-**Exploring:** Haskell, Rust, Erlang, OCaml, Racket, Agda, Elm
+**Also Experienced With:** C, C#, Python, Haskell, Rust
+
+**Exploring:** Haskell, Erlang, OCaml, Racket, Agda, Elm
+
+
+### 🤖 AI & Agentic Systems
+
+I've been working hands-on with large language models and agentic AI — integrating LLMs into production backends, designing multi-step autonomous agents, and building AI-powered product features. Key areas of focus:
+
+- **Agentic AI:** designing systems where LLMs autonomously plan, reason, and execute multi-step workflows
+- **LLM Integration:** embedding Anthropic Claude and other models directly into backend services via API
+- **RAG (Retrieval-Augmented Generation):** building knowledge-grounded pipelines for accurate, context-aware responses
+- **Prompt Engineering:** crafting structured prompts and chains for reliable, production-grade LLM behaviour
+- **AI-powered features:** using AI to automate complex business logic and enhance user experiences
 
 
 ### 🔬 What Excites Me
 
+- Large Language Models (LLMs) & Agentic AI Systems
 - Programming Language Theory & Implementation
 - Distributed Systems & Concurrency
 - Formal Methods & Theorem Proving
 - Robotics & Autonomous Systems
 - Cryptography & Security
 - Functional Programming Paradigms
-- AI and Machine Learning
+- Machine Learning & AI Fundamentals
 
 
 ### 🌱 Currently Learning
 
-Cryptography, Racket, and diving deeper into AI/ML fundamentals
+Agentic AI systems, prompt engineering, RAG pipelines, cryptography, Racket, and diving deeper into AI/ML and linear algebra fundamentals.
 
 
 ### 🌍 Beyond Code
 
-Based in Italy, I'm active in tech communities and meetups. When I'm not programming, you'll find me:
+Based in Milan, Italy, I'm active in tech communities and meetups. When I'm not programming, you'll find me:
 - Reading (philosophy, history, tech)
 - Outdoors (walking, running, climbing, sailing)
 - In the kitchen (making fresh pasta or baking bread)
@@ -66,4 +81,7 @@ Books I plan to read next:
 
 You can find more on my [Goodreads](https://www.goodreads.com/user/show/75913668-luca) profile.
 
-### :newspaper: You can find me on [Bluesky](https://bsky.app/profile/lucazulian.bsky.social), [LinkedIn](https://www.linkedin.com/in/zulianluca/) or [Mastodon](https://mastodon.online/@luca_julian)
+
+### 📰 Find me on
+
+[Bluesky](https://bsky.app/profile/lucazulian.bsky.social) · [LinkedIn](https://www.linkedin.com/in/zulianluca/) · [Mastodon](https://mastodon.online/@luca_julian)
