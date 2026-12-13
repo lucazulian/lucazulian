@@ -2,16 +2,45 @@
 
 I'm Luca Zulian, a Senior Backend Engineer with over 20 years of experience building scalable, reliable, and high-availability distributed systems. I specialise in Elixir, Phoenix, PostgreSQL, and TypeScript, working across the backend stack to deliver clean, maintainable solutions. Lately I've also been integrating AI and large language models (LLMs) into production applications, building intelligent features and agentic systems.
 
+I also build my own developer tools from scratch in C: [**Wye**](https://github.com/lucazulian/wye), a code editor, and [**Rev**](https://github.com/lucazulian/rev), a GitHub inbox and code review app.
+
 I'm passionate about functional programming, distributed systems, and exploring the foundations of computation through compilers, type theory, and formal methods.
+
+
+### 🛠️ Featured Projects
+
+Two handmade, open-source tools (GPL-3.0) I use every day. Both are written in C, with no framework underneath, and share the same engine.
+
+#### [Wye](https://github.com/lucazulian/wye) · a fast, handmade code editor in C
+
+A code editor written from scratch in C11, with real-time collaboration designed in from the first line: the text buffer is a CRDT, and every edit is a serializable operation.
+
+- **Editor:** multiple cursors, split panes and tabs, project search and replace in one editable tab
+- **Languages:** tree-sitter highlighting for 60+ languages, plus language servers that Wye downloads by itself
+- **Workspace:** terminal, git, debugger (DAP), PostgreSQL data sources with query plans, HTTP client, Docker containers
+- **AI:** an agent that follows the project's rules file and proposes multi-file changes reviewed hunk by hunk, with MCP servers and edit predictions from a local model
+
+#### [Rev](https://github.com/lucazulian/rev) · a fast, handmade GitHub inbox and code review app in C
+
+A desktop app for working through GitHub notifications, pull requests and issues, and for reviewing local changes before they become a pull request.
+
+- **Inbox:** notifications kept locally and grouped by rules, with Done and Later actions
+- **Code review:** per-hunk "reviewed" marking, draft line comments, full-file view with blame and history
+- **Local review:** `rev review` shows a branch against any base, with comments kept on your machine
+- **AI:** coding agents can wait for your comments, reply, and request a review; the agent panel works with Anthropic, a local Ollama server, or external agents, and posts nothing until you submit
+
+Try it without a GitHub account: `make demo`.
 
 
 ### 💼 Technical Focus
 
 **Current Stack:** Elixir, Phoenix, PostgreSQL, TypeScript
 
-**AI & LLM:** Anthropic Claude, LangChain, OpenClaw, OpenCode, RAG (Retrieval-Augmented Generation), Prompt Engineering, Agentic AI Systems
+**Systems & Tooling:** C11, CRDTs, tree-sitter, Language Server Protocol, Debug Adapter Protocol
 
-**Also Experienced With:** C, C#, Python, Haskell, Rust
+**AI & LLM:** Anthropic Claude, LangChain, OpenClaw, OpenCode, RAG (Retrieval-Augmented Generation), Prompt Engineering, Agentic AI Systems, MCP
+
+**Also Experienced With:** C#, Python, Haskell, Rust
 
 **Exploring:** Haskell, Erlang, OCaml, Racket, Agda, Elm
 
@@ -25,11 +54,13 @@ I've been working hands-on with large language models and agentic AI — integra
 - **RAG (Retrieval-Augmented Generation):** building knowledge-grounded pipelines for accurate, context-aware responses
 - **Prompt Engineering:** crafting structured prompts and chains for reliable, production-grade LLM behaviour
 - **AI-powered features:** using AI to automate complex business logic and enhance user experiences
+- **Human-in-the-loop tooling:** agent workflows in [Wye](https://github.com/lucazulian/wye) and [Rev](https://github.com/lucazulian/rev) where every change a model proposes is reviewed before it lands
 
 
 ### 🔬 What Excites Me
 
 - Large Language Models (LLMs) & Agentic AI Systems
+- Developer Tools & Handmade Software
 - Programming Language Theory & Implementation
 - Distributed Systems & Concurrency
 - Formal Methods & Theorem Proving
