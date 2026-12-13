@@ -11,7 +11,7 @@ I'm passionate about functional programming, distributed systems, and exploring 
 
 Two handmade, open-source tools (GPL-3.0) I use every day. Both are written in C, with no framework underneath, and share the same engine.
 
-#### [Wye](https://github.com/lucazulian/wye) · a fast, handmade code editor in C
+#### <a href="https://github.com/lucazulian/wye"><img src="https://github.com/lucazulian/wye/raw/main/documentation/logo/fiume.svg" alt="Wye logo" height="28" align="top"></a> [Wye](https://github.com/lucazulian/wye) · a fast, handmade code editor in C
 
 A code editor written from scratch in C11, with real-time collaboration designed in from the first line: the text buffer is a CRDT, and every edit is a serializable operation.
 
@@ -20,7 +20,7 @@ A code editor written from scratch in C11, with real-time collaboration designed
 - **Workspace:** terminal, git, debugger (DAP), PostgreSQL data sources with query plans, HTTP client, Docker containers
 - **AI:** an agent that follows the project's rules file and proposes multi-file changes reviewed hunk by hunk, with MCP servers and edit predictions from a local model
 
-#### [Rev](https://github.com/lucazulian/rev) · a fast, handmade GitHub inbox and code review app in C
+#### <a href="https://github.com/lucazulian/rev"><img src="https://github.com/lucazulian/rev/raw/main/assets/logo.svg" alt="Rev logo" height="28" align="top"></a> [Rev](https://github.com/lucazulian/rev) · a fast, handmade GitHub inbox and code review app in C
 
 A desktop app for working through GitHub notifications, pull requests and issues, and for reviewing local changes before they become a pull request.
 
