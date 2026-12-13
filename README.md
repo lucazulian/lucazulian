@@ -32,6 +32,13 @@ A desktop app for working through GitHub notifications, pull requests and issues
 Try it without a GitHub account: `make demo`.
 
 
+### 💖 Sponsor
+
+Wye and Rev are free software, built and maintained in my spare time. If they save you time, consider [sponsoring their development](https://github.com/sponsors/lucazulian).
+
+Sponsorship goes toward prebuilt releases, wider platform support and faster fixes.
+
+
 ### 💼 Technical Focus
 
 **Current Stack:** Elixir, Phoenix, PostgreSQL, TypeScript
