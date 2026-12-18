@@ -2,14 +2,14 @@
 
 I'm Luca Zulian, a Senior Backend Engineer with over 20 years of experience building scalable, reliable, and high-availability distributed systems. I specialise in Elixir, Phoenix, PostgreSQL, and TypeScript, working across the backend stack to deliver clean, maintainable solutions. Lately I've also been integrating AI and large language models (LLMs) into production applications, building intelligent features and agentic systems.
 
-I also build my own developer tools from scratch in C: [**Wye**](https://github.com/lucazulian/wye), a code editor, and [**Rev**](https://github.com/lucazulian/rev), a GitHub inbox and code review app.
+I also build my own developer tools from scratch in C: [**Wye**](https://github.com/lucazulian/wye), a code editor, [**Rev**](https://github.com/lucazulian/rev), a GitHub inbox and code review app, and [**Nex**](https://github.com/lucazulian/nex), a network traffic monitor.
 
 I'm passionate about functional programming, distributed systems, and exploring the foundations of computation through compilers, type theory, and formal methods.
 
 
 ### 🛠️ Featured Projects
 
-Two handmade, open-source tools (GPL-3.0) I use every day. Both are written in C, with no framework underneath, and share the same engine.
+Three handmade, open-source tools (GPL-3.0) I use every day. All are written in C, with no framework underneath; Wye and Rev share the same engine.
 
 #### <a href="https://github.com/lucazulian/wye"><img src="https://github.com/lucazulian/wye/raw/main/documentation/logo/fiume.svg" alt="Wye logo" height="28" align="top"></a> [Wye](https://github.com/lucazulian/wye) · a fast, handmade code editor in C
 
@@ -31,10 +31,22 @@ A desktop app for working through GitHub notifications, pull requests and issues
 
 Try it without a GitHub account: `make demo`.
 
+#### <a href="https://github.com/lucazulian/nex"><img src="https://github.com/lucazulian/nex/raw/main/documentation/logo/nex.svg" alt="Nex logo" height="28" align="top"></a> [Nex](https://github.com/lucazulian/nex) · a fast, handmade network traffic monitor in C
+
+A network traffic monitor written from scratch in C11: what goes in and out of the machine, who it talks to and over which services, as it happens.
+
+- **Sources:** live capture on an adapter (BPF on macOS, packet sockets on Linux, no capture library), pcap and pcapng files, with pcap-style filters checked as you type
+- **Overview and Inspect:** totals and charts in and out, the busiest hosts and services, every connection sortable and searchable, with its packets as they pass
+- **Payloads:** hex dumps, DNS, HTTP, TLS and QUIC read in clear, TCP and UDP conversations put back together
+- **Hosts and alerts:** reverse DNS, countries and networks from MaxMind DB files, favorites, a blacklist, and notifications over rate thresholds
+- **Telemetry:** Nex measures its own input latency, frame times, CPU and memory, and nothing leaves the machine
+
+Try it without capture privileges: `nex --demo`.
+
 
 ### 💖 Sponsor
 
-Wye and Rev are free software, built and maintained in my spare time. If they save you time, consider [sponsoring their development](https://github.com/sponsors/lucazulian).
+Wye, Rev and Nex are free software, built and maintained in my spare time. If they save you time, consider [sponsoring their development](https://github.com/sponsors/lucazulian).
 
 Sponsorship goes toward prebuilt releases, wider platform support and faster fixes.
 
@@ -43,7 +55,7 @@ Sponsorship goes toward prebuilt releases, wider platform support and faster fix
 
 **Current Stack:** Elixir, Phoenix, PostgreSQL, TypeScript
 
-**Systems & Tooling:** C11, CRDTs, tree-sitter, Language Server Protocol, Debug Adapter Protocol
+**Systems & Tooling:** C11, CRDTs, tree-sitter, Language Server Protocol, Debug Adapter Protocol, packet capture (BPF, pcap)
 
 **AI & LLM:** Anthropic Claude, LangChain, OpenClaw, OpenCode, RAG (Retrieval-Augmented Generation), Prompt Engineering, Agentic AI Systems, MCP
 
